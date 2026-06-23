@@ -4,6 +4,12 @@ Este projeto demonstra o uso do **padrão de projeto Memento** em Java, aplicado
 
 ## 📌 Estrutura
 
+
+  ***DIAGRAMA DE CLASSES***
+
+  <img width="3664" height="1750" alt="592255910-5d96fc0c-d8a1-4a7d-b41f-2361e0da450c" src="https://github.com/user-attachments/assets/f4a78833-40d9-47e1-b054-ea33cb8e7dbe" />
+
+
 - **Interface**
   - `ProdutoEstado` → define o contrato para os diferentes estados de um produto.
 
